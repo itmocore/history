@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>История корпусов ИТМО</title>
+  <meta name="description" content="Итоговый историко-архитектурный справочник по корпусам ИТМО, объединённый из двух проектов и актуализированный в 2026 году.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-badge">ИТ</div>
+        <div>
+          <div class="nav-logo-text">ИТМО</div>
+          <div class="nav-logo-sub">История корпусов</div>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#map-section">Карта</a></li>
+        <li><a href="#timeline-section">Хронология</a></li>
+        <li><a href="#buildings-section">Корпуса</a></li>
+        <li><a href="#about-section">О проекте</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="hero-content">
+      <div class="hero-tag">Актуализировано в 2026 году</div>
+      <h1 class="hero-title">
+        История <em>корпусов</em><br>университета ИТМО
+      </h1>
+      <p class="hero-desc">
+        Итоговый цифровой справочник, собранный из двух исходных студенческих проектов и перепроверенный по открытым источникам.
+        В версии 2026 года удалены авторские подписи, спорные неподтверждённые вставки и несверенные формулировки; вместо них добавлены аккуратные исторические справки и ссылки на источники.
+      </p>
+      <div class="hero-actions">
+        <a href="#map-section" class="btn btn-primary">Открыть карту</a>
+        <a href="#buildings-section" class="btn btn-secondary">Все корпуса →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num">5</div>
+          <div class="stat-label">Исторических корпусов</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">1900</div>
+          <div class="stat-label">Старт современной истории ИТМО</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2026</div>
+          <div class="stat-label">Версия итогового проекта</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-map-preview">
+        <div id="hero-mini-map"></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="map-section" id="map-section">
+    <div class="container">
+      <div class="map-header">
+        <div class="section-label">Интерактивная карта</div>
+        <h2 class="section-title">Корпуса на карте<br>Санкт-Петербурга</h2>
+        <p class="section-desc">На карте отмечены пять зданий, вокруг которых выстроена эта версия проекта. Для каждого корпуса подготовлена отдельная страница с историей, краткими фактами и перечнем источников.</p>
+      </div>
+      <div class="map-container">
+        <div id="main-map"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="timeline-section" id="timeline-section">
+    <div class="container">
+      <div class="section-label">Хронология</div>
+      <h2 class="section-title">Ключевые даты<br>в истории ИТМО</h2>
+      <p class="section-desc">Здесь объединены вехи университетской истории и моменты, связанные с формированием сегодняшнего кампуса.</p>
+    </div>
+    <div class="timeline-wrapper">
+      <div class="timeline-track" id="timeline-track"></div>
+    </div>
+  </section>
+
+  <section class="buildings-section" id="buildings-section">
+    <div class="container">
+      <div class="section-label">Корпуса ИТМО</div>
+      <h2 class="section-title">Исторические здания<br>университета</h2>
+      <p class="section-desc">От классицизма конца XVIII века до неоклассицизма начала XX столетия — в кампусе ИТМО сосуществуют разные архитектурные эпохи и разные университетские биографии.</p>
+      <div class="buildings-grid" id="buildings-grid"></div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="section-label">О проекте</div>
+          <blockquote class="about-quote">
+            Корпуса ИТМО — это не только учебные адреса, но и часть истории петербургского образования, науки и городской архитектуры.
+          </blockquote>
+          <p class="about-text">
+            Эта версия сайта собрана как единый итоговый проект на основе двух переданных архивов. За основу взята более сильная визуальная структура второго проекта, а изображения и часть технической базы — из первого.
+          </p>
+          <p class="about-text">
+            Все тексты заново вычитаны и переписаны там, где исходные формулировки были спорными, слишком художественными или не подтверждались открытыми источниками. Отдельно убраны раздел с авторами, бренд История корпусов ИТМО и фольклорные расшифровки аббревиатуры «ЛИТМО».
+          </p>
+          <div class="note-card">
+            <div class="note-card-title">Что изменено в версии 2026</div>
+            <div class="note-card-text">
+              Даты проекта обновлены до 2026 года, а на страницы корпусов добавлены списки ссылок, по которым можно проверить основные исторические сведения.
+            </div>
+          </div>
+          <div class="verification-card">
+            <h3>Как проводилась сверка</h3>
+            <p>История университета и текущий статус корпусов сверялись прежде всего по официальным страницам ИТМО и ITMO.STUDENTS. Для уточнения архитектурных сведений и биографий зданий использовались материалы виртуального музея ИТМО и профильные архитектурные справочники.</p>
+            <p>На главной странице собраны базовые источники, а на каждой странице корпуса приведён собственный список ссылок по конкретному зданию.</p>
+          </div>
+        </div>
+        <div>
+          <div class="about-card">
+            <div class="about-card-title">Базовые источники проекта</div>
+            <ul class="source-list" id="home-sources-list"></ul>
+          </div>
+          <div class="verification-card home-sources-card">
+            <h3>Почему источники вынесены прямо в проект</h3>
+            <p>Так итоговая версия остаётся не просто красивой витриной, а проверяемым учебным проектом. По ссылкам можно увидеть, какие сведения взяты с официальных страниц, а какие уточнены по историческим и архитектурным материалам.</p>
+            <p>Это особенно важно для корпусов, история которых складывалась задолго до появления самого ИТМО и включает несколько учреждений, владельцев и реконструкций.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">История корпусов ИТМО</div>
+        <div class="footer-text" style="margin-top:6px">
+          Итоговая версия проекта · Санкт-Петербург · 2026
+        </div>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#map-section">Карта</a></li>
+        <li><a href="#buildings-section">Корпуса</a></li>
+        <li><a href="#about-section">О проекте</a></li>
+        <li><a href="https://itmo.ru" target="_blank" rel="noopener noreferrer">itmo.ru ↗</a></li>
+      </ul>
+      <div class="footer-text">
+        © 2026 · История корпусов ИТМО<br>
+        Карты: OpenStreetMap · CARTO
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
